@@ -25,24 +25,27 @@
 <main>
 <a class="lang" href="privacidad.html" hreflang="es">Español</a>
 <h1>ChessDissect Privacy Policy</h1>
-<p class="meta">Effective date: October 15, 2026</p>
+<p class="meta">Effective date: December 13, 2026</p>
 
-<p>ChessDissect is a chess analysis app for Android developed by Archnimzo. It works offline most of the time and needs no account. This policy explains what information leaves your device and where it goes.</p>
+<p>ChessDissect is a chess analysis app for Android and Windows developed by Archnimzo. It works offline most of the time and needs no account. This policy explains what information leaves your device or PC and where it goes.</p>
 
 <h2>Summary</h2>
 <ul>
   <li>There are no user accounts and no sign-in.</li>
   <li>There is no analytics, advertising, crash reporting or tracking of any kind.</li>
-  <li>We run no servers: the app sends none of your data to the developer. The only thing we receive is the order information that Google Play provides to developers when you buy the app.</li>
-  <li>Your games, analyses, mistakes and settings are stored only on your device.</li>
+  <li>We run no servers: the app sends none of your data to the developer. The only thing we receive is the order information that Google Play or Microsoft Store provides to developers when you buy the app.</li>
+  <li>Your games, analyses, mistakes and settings are stored only on your device or PC.</li>
   <li>The app only connects to the internet for the features described below, always directly to the relevant service (Lichess, Chess.com or GitHub).</li>
 </ul>
 
-<h2>Data stored on your device</h2>
-<p>Games you import or download, their analyses, the mistakes the app detects and your preferences (board, pieces, engine options) are kept in the app's internal storage. Analysis is done by the Stockfish engine on the device itself. None of this is sent anywhere.</p>
-<p>Only when you ask for it does the app export files (PGN or backups) to your Downloads folder or a location you choose, copy text to the clipboard, or open the Android share menu.</p>
-<p>If Android backup to your Google account is turned on, the system may include the app's data in that backup. It is handled by Google according to your settings; the developer has no access to it.</p>
-<p>You can delete all of this data from within the app or by uninstalling it (or with "Clear data" in Android settings).</p>
+<h2>Data stored on your device or PC</h2>
+<p>Games you import or download, their analyses, the mistakes the app detects, your trainer progress and your preferences (board, pieces, engine options, your Lichess and Chess.com usernames) are kept in the app's storage. Analysis is done by chess engines on the device or PC itself. None of this is sent anywhere.</p>
+<p>Only when you ask for it does the app save files (PGN or backups) to your Downloads folder or a location you choose, open the PGN files you give it, copy text to the clipboard or, on Android, open the share menu.</p>
+<p><strong>On Android</strong>, if Android backup to your Google account is turned on, the system may include the app's data in that backup. It is handled by Google according to your settings; the developer has no access to it. You can delete the data from within the app, by uninstalling it or with "Clear data" in Android settings.</p>
+<p><strong>On Windows</strong>, data is kept in the app's data folder inside your user profile and is not synced to any cloud. Uninstalling the app deletes it: to keep it, save a backup wherever you like first. The folders you pick when saving and the list of your engines are kept in that same folder.</p>
+
+<h2>UCI engines you add on Windows</h2>
+<p>On Windows you can add your own UCI chess engines (.exe programs already on your PC). ChessDissect stores only the path of the file you choose and its name, runs that program on your PC and talks to it over the UCI protocol (positions and moves). The app does not download or install engines, and sends nothing about them. Those programs belong to their own authors: whatever they do on their own, including whether they connect to the internet, is up to them and their terms.</p>
 
 <h2>Connections to third-party services</h2>
 <div class="wrap">
@@ -51,22 +54,29 @@
   <tbody>
     <tr><td>Download games from Lichess</td><td>lichess.org</td><td>The username you type, the maximum number of games and, if you set them, the date range and time controls (bullet, blitz…)</td><td>Only when you tap download</td></tr>
     <tr><td>Download games from Chess.com</td><td>api.chess.com</td><td>The username you type (dates and time controls are filtered on the device)</td><td>Only when you tap download</td></tr>
-    <tr><td>Book-move detection during review</td><td>explorer.lichess.ovh (Lichess opening explorer)</td><td>Opening positions (in FEN notation) of the game you are reviewing, at most the first 24 half-moves. No player names or other game data are sent. Answers are cached on the device so the query is not repeated</td><td>When you review a game</td></tr>
-    <tr><td>Native engine (NNUE network, ~98 MB)</td><td>github.com</td><td>Only the download request for the file, which is verified against its SHA-256 hash</td><td>Only if you download it from Settings</td></tr>
+    <tr><td>Native engine on Android (NNUE network, ~98 MB)</td><td>github.com</td><td>Only the download request for the file, which is verified against its SHA-256 hash</td><td>Only if you download it from Settings (not needed on Windows: it is included)</td></tr>
   </tbody>
 </table>
 </div>
 <p>As with any internet connection, these services receive your IP address and technical details of the system browser (such as the user agent). ChessDissect adds no identifiers of its own. Their use of that data is governed by their own policies: <a href="https://lichess.org/privacy">Lichess</a>, <a href="https://www.chess.com/legal/privacy">Chess.com</a> and <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">GitHub</a>. All connections use HTTPS.</p>
+<p>Opening names and book moves are worked out on the device itself, offline. Links in the app (for example, to a game on Lichess, a FIDE profile or the licenses) only open in your browser when you tap them.</p>
 
-<h2>Purchase on Google Play</h2>
-<p>ChessDissect is a paid app. The purchase is handled by Google Play: payment, your billing details and refunds are governed by Google's terms and <a href="https://policies.google.com/privacy">privacy policy</a>. Google provides the developer with details of each order, such as its number, date, amount and the country or region of purchase, which we use only for accounting, tax obligations and handling refunds or enquiries. We never receive your card or payment method details. The app has no in-app purchases and does not check its license against servers of our own.</p>
+<h2>Feedback by email</h2>
+<p>"Send feedback" opens your email app with a message addressed to us and some technical details already filled in (app version, device model and Android version or Windows version, language and analysis engine), which you can see and change. Nothing is sent until you send it. We use those emails only to reply to you and to fix bugs.</p>
 
-<h2>Android permissions</h2>
+<h2>Purchase</h2>
+<p>ChessDissect is a paid app, with no in-app purchases or subscriptions, and it does not check its license against servers of our own. We never receive your card or payment method details.</p>
+<p><strong>Google Play (Android):</strong> payment, your billing details and refunds are governed by Google's terms and <a href="https://policies.google.com/privacy">privacy policy</a>. Google provides the developer with details of each order, such as its number, date, amount and the country or region of purchase, which we use only for accounting, tax obligations and handling refunds or enquiries. The app may show Google Play's rating prompt, which is handled by Google.</p>
+<p><strong>Microsoft Store (Windows):</strong> payment, your billing details and refunds are governed by Microsoft Store's terms and the <a href="https://privacy.microsoft.com/privacystatement">Microsoft Privacy Statement</a>. Microsoft provides the developer with sales and installation reports, which we use only for accounting, tax obligations and handling refunds or enquiries.</p>
+
+<h2>Permissions</h2>
+<p><strong>Android:</strong></p>
 <ul>
   <li><strong>Internet:</strong> for the connections in the table above.</li>
   <li><strong>Network state:</strong> to warn you before downloading the NNUE network without Wi-Fi.</li>
 </ul>
-<p>The app does not request access to your location, contacts, camera, microphone or files.</p>
+<p><strong>Windows:</strong> the app installs like other desktop apps, with full access ("runFullTrust"), which it needs to run chess engines. It only uses the files you open or save and the engines you add.</p>
+<p>The app does not request access to your location, contacts, camera or microphone.</p>
 
 <h2>Children</h2>
 <p>ChessDissect does not collect personal data from anyone, including children.</p>

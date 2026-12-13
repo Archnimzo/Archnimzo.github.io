@@ -25,24 +25,27 @@
 <main>
 <a class="lang" href="privacy.html" hreflang="en">English</a>
 <h1>Política de privacidad de ChessDissect</h1>
-<p class="meta">Fecha de entrada en vigor: 15 de octubre de 2026</p>
+<p class="meta">Fecha de entrada en vigor: 13 de diciembre de 2026</p>
 
-<p>ChessDissect es una app de análisis de ajedrez para Android desarrollada por Archnimzo. Funciona sin conexión la mayor parte del tiempo y no necesita cuenta. Esta política explica qué información sale de tu dispositivo y a dónde va.</p>
+<p>ChessDissect es una app de análisis de ajedrez para Android y Windows desarrollada por Archnimzo. Funciona sin conexión la mayor parte del tiempo y no necesita cuenta. Esta política explica qué información sale de tu dispositivo o de tu PC y a dónde va.</p>
 
 <h2>Resumen</h2>
 <ul>
   <li>No hay cuentas de usuario ni inicio de sesión.</li>
   <li>No hay analítica, publicidad, informes de errores ni rastreo de ningún tipo.</li>
-  <li>No tenemos servidores: la app no envía ningún dato tuyo al desarrollador. Lo único que nos llega es la información del pedido que Google Play facilita a los desarrolladores cuando compras la app.</li>
-  <li>Tus partidas, análisis, errores y ajustes se guardan solo en tu dispositivo.</li>
+  <li>No tenemos servidores: la app no envía ningún dato tuyo al desarrollador. Lo único que nos llega es la información del pedido que Google Play o Microsoft Store facilitan a los desarrolladores cuando compras la app.</li>
+  <li>Tus partidas, análisis, errores y ajustes se guardan solo en tu dispositivo o en tu PC.</li>
   <li>La app solo se conecta a internet para las funciones que se describen abajo, y siempre directamente con el servicio correspondiente (Lichess, Chess.com o GitHub).</li>
 </ul>
 
-<h2>Datos que se guardan en tu dispositivo</h2>
-<p>Las partidas que importas o descargas, sus análisis, los errores que detecta la app y tus preferencias (tablero, piezas, opciones del motor) se guardan en el almacenamiento interno de la app. El análisis lo hace el motor Stockfish dentro del propio dispositivo. Nada de esto se envía a ningún sitio.</p>
-<p>Solo cuando tú lo pides, la app exporta archivos (PGN o copias de respaldo) a la carpeta Descargas o al lugar que elijas, copia texto al portapapeles o abre el menú de compartir de Android.</p>
-<p>Si tienes activada la copia de seguridad de Android en tu cuenta de Google, el sistema puede incluir los datos de la app en esa copia. La gestiona Google según tu configuración; el desarrollador no tiene acceso a ella.</p>
-<p>Puedes borrar todos estos datos desde la app o desinstalándola (o con «Borrar datos» en los ajustes de Android).</p>
+<h2>Datos que se guardan en tu dispositivo o en tu PC</h2>
+<p>Las partidas que importas o descargas, sus análisis, los errores que detecta la app, tu progreso en el entrenador y tus preferencias (tablero, piezas, opciones del motor, tus usuarios de Lichess y Chess.com) se guardan en el almacenamiento de la app. El análisis lo hacen los motores de ajedrez en el propio dispositivo o PC. Nada de esto se envía a ningún sitio.</p>
+<p>Solo cuando tú lo pides, la app guarda archivos (PGN o copias de respaldo) en la carpeta Descargas o en el lugar que elijas, abre los archivos PGN que tú le pasas, copia texto al portapapeles o, en Android, abre el menú de compartir.</p>
+<p><strong>En Android</strong>, si tienes activada la copia de seguridad de Android en tu cuenta de Google, el sistema puede incluir los datos de la app en esa copia. La gestiona Google según tu configuración; el desarrollador no tiene acceso a ella. Puedes borrar los datos desde la app, desinstalándola o con «Borrar datos» en los ajustes de Android.</p>
+<p><strong>En Windows</strong>, los datos se guardan en la carpeta de datos de la app dentro de tu perfil de usuario y no se sincronizan con ninguna nube. Desinstalar la app los borra: para conservarlos, guarda antes una copia de respaldo donde quieras. Las carpetas que eliges al guardar y la lista de tus motores se guardan en esa misma carpeta.</p>
+
+<h2>Motores UCI que añades en Windows</h2>
+<p>En Windows puedes añadir tus propios motores de ajedrez UCI (programas .exe que ya tengas en tu PC). ChessDissect guarda solo la ruta del archivo que eliges y su nombre, ejecuta ese programa en tu PC y se comunica con él por el protocolo UCI (posiciones y jugadas). La app no descarga ni instala motores, ni envía nada sobre ellos. Esos programas son de sus propios autores: lo que hagan por su cuenta, incluido si se conectan a internet, depende de ellos y de sus condiciones.</p>
 
 <h2>Conexiones a servicios de terceros</h2>
 <div class="wrap">
@@ -51,22 +54,29 @@
   <tbody>
     <tr><td>Descargar partidas de Lichess</td><td>lichess.org</td><td>El nombre de usuario que escribes, el número máximo de partidas y, si los indicas, el rango de fechas y los ritmos de juego (bala, blitz…)</td><td>Solo al pulsar descargar</td></tr>
     <tr><td>Descargar partidas de Chess.com</td><td>api.chess.com</td><td>El nombre de usuario que escribes (las fechas y los ritmos de juego se filtran en el dispositivo)</td><td>Solo al pulsar descargar</td></tr>
-    <tr><td>Detectar jugadas de libro en la revisión</td><td>explorer.lichess.ovh (explorador de aperturas de Lichess)</td><td>Posiciones de la apertura (en notación FEN) de la partida que revisas, como mucho las 24 primeras medias jugadas. No se envían nombres de jugadores ni otros datos de la partida. Las respuestas se guardan en el dispositivo para no repetir la consulta</td><td>Al revisar una partida</td></tr>
-    <tr><td>Motor nativo (red NNUE, ~98 MB)</td><td>github.com</td><td>Solo la petición de descarga del archivo, que se verifica con su huella SHA-256</td><td>Solo si la descargas desde Ajustes</td></tr>
+    <tr><td>Motor nativo en Android (red NNUE, ~98 MB)</td><td>github.com</td><td>Solo la petición de descarga del archivo, que se verifica con su huella SHA-256</td><td>Solo si la descargas desde Ajustes (en Windows no hace falta: va incluida)</td></tr>
   </tbody>
 </table>
 </div>
 <p>Como en cualquier conexión a internet, estos servicios reciben tu dirección IP y datos técnicos del navegador del sistema (como el «user agent»). ChessDissect no añade identificadores propios. El uso que hagan de esos datos se rige por sus políticas: <a href="https://lichess.org/privacy">Lichess</a>, <a href="https://www.chess.com/legal/privacy">Chess.com</a> y <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">GitHub</a>. Todas las conexiones usan HTTPS.</p>
+<p>El nombre de las aperturas y las jugadas de libro se calculan en el propio dispositivo, sin conexión. Los enlaces de la app (por ejemplo, a una partida en Lichess, a un perfil de la FIDE o a las licencias) solo se abren en tu navegador cuando los tocas.</p>
 
-<h2>Compra en Google Play</h2>
-<p>ChessDissect es una app de pago. La compra la gestiona Google Play: el pago, tus datos de facturación y los reembolsos se rigen por las condiciones y la <a href="https://policies.google.com/privacy">política de privacidad de Google</a>. Google facilita al desarrollador datos de cada pedido, como su número, la fecha, el importe y el país o la región de compra, que solo usamos para la contabilidad, las obligaciones fiscales y la atención de reembolsos o consultas. Nunca recibimos los datos de tu tarjeta ni de tu medio de pago. La app no hace compras dentro de la app ni comprueba la licencia con servidores propios.</p>
+<h2>Comentarios por correo</h2>
+<p>«Enviar comentarios» abre tu app de correo con un mensaje dirigido a nosotros y unos datos técnicos ya escritos (versión de la app, modelo y versión de Android o versión de Windows, idioma y motor del análisis), que puedes ver y cambiar. No se envía nada hasta que tú lo envías. Usamos esos correos solo para responderte y para corregir errores.</p>
 
-<h2>Permisos de Android</h2>
+<h2>Compra</h2>
+<p>ChessDissect es una app de pago, sin compras dentro de la app ni suscripciones, y no comprueba la licencia con servidores propios. Nunca recibimos los datos de tu tarjeta ni de tu medio de pago.</p>
+<p><strong>Google Play (Android):</strong> el pago, tus datos de facturación y los reembolsos se rigen por las condiciones y la <a href="https://policies.google.com/privacy">política de privacidad de Google</a>. Google facilita al desarrollador datos de cada pedido, como su número, la fecha, el importe y el país o la región de compra, que solo usamos para la contabilidad, las obligaciones fiscales y la atención de reembolsos o consultas. La app puede mostrar el aviso de valoración de Google Play, que gestiona Google.</p>
+<p><strong>Microsoft Store (Windows):</strong> el pago, tus datos de facturación y los reembolsos se rigen por las condiciones de Microsoft Store y la <a href="https://privacy.microsoft.com/privacystatement">declaración de privacidad de Microsoft</a>. Microsoft facilita al desarrollador informes de ventas e instalaciones, que solo usamos para la contabilidad, las obligaciones fiscales y la atención de reembolsos o consultas.</p>
+
+<h2>Permisos</h2>
+<p><strong>Android:</strong></p>
 <ul>
   <li><strong>Internet:</strong> para las conexiones de la tabla anterior.</li>
   <li><strong>Estado de la red:</strong> para avisarte antes de descargar la red NNUE sin Wi-Fi.</li>
 </ul>
-<p>La app no pide acceso a tu ubicación, contactos, cámara, micrófono ni archivos.</p>
+<p><strong>Windows:</strong> la app se instala como las demás apps de escritorio, con acceso completo («runFullTrust»), que necesita para ejecutar los motores de ajedrez. Solo usa los archivos que tú abres o guardas y los motores que tú añades.</p>
+<p>La app no pide acceso a tu ubicación, contactos, cámara ni micrófono.</p>
 
 <h2>Menores</h2>
 <p>ChessDissect no recoge datos personales de nadie, tampoco de menores.</p>
